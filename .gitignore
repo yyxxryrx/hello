@@ -1,0 +1,14 @@
+# Xmake cache
+.xmake/
+build/
+
+# Build cache
+target/
+
+# IDE cache
+.vscode/
+.zed/
+.idea/
+
+# MacOS Cache
+.DS_Store
